@@ -3,7 +3,8 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { LangToggle } from './Library';
-import { available, LANG_NAME, pick, REPO, UI, type Lang, type Profile, type Video } from '@/lib/videos';
+import ReelVideo from './ReelVideo';
+import { available, LANG_NAME, pick, UI, type Lang, type Profile, type Video } from '@/lib/videos';
 import { useLang } from '@/lib/useLang';
 
 export default function Player({ video, profile }: { video: Video; profile: Profile }) {
@@ -31,9 +32,7 @@ export default function Player({ video, profile }: { video: Video; profile: Prof
       </div>
 
       <div className="reel">
-        <div className="player">
-          <video key={shown} src={data.video} poster={data.cover} controls playsInline preload="metadata" />
-        </div>
+        <ReelVideo src={data.video} poster={data.cover} />
 
         <div className="side">
           <Link href="/" className="mini-author">
@@ -58,9 +57,7 @@ export default function Player({ video, profile }: { video: Video; profile: Prof
           <ul className="tags">{data.hashtags.map((h) => <li key={h}>{h}</li>)}</ul>
 
           <div className="actions">
-            <a className="btn" href={data.video} download>{t.download}</a>
-            <a className="btn ghost" href={`${REPO}/raw/main/public${data.video}`} target="_blank" rel="noreferrer">{t.github}</a>
-            <a className="btn ghost" href={profile.instagram} target="_blank" rel="noreferrer">{t.follow}</a>
+            <a className="btn" href={profile.instagram} target="_blank" rel="noreferrer">{t.follow}</a>
           </div>
 
           {video.sources?.length ? (

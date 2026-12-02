@@ -47,6 +47,8 @@ img { max-width: 100%; display: block; }
 .stats b { font-weight: 700; }
 .name { font-weight: 700; margin: 0 0 2px; }
 .bio { margin: 0; white-space: pre-line; }
+.weblink { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; color: var(--blue); font-weight: 600; text-decoration: none; }
+.weblink:hover { text-decoration: underline; }
 
 /* tabs + search */
 .tabs { display: flex; justify-content: center; border-top: 1px solid var(--line); margin-bottom: 16px; }
@@ -71,6 +73,14 @@ img { max-width: 100%; display: block; }
 .reel { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 28px; align-items: start; }
 .player { position: relative; background: #000; border-radius: 12px; overflow: hidden; aspect-ratio: 9 / 16; max-height: 82vh; max-width: 100%; }
 .player video { width: 100%; height: 100%; display: block; background: #000; }
+.player video { cursor: pointer; -webkit-touch-callout: none; user-select: none; }
+.player:fullscreen { max-height: none; border-radius: 0; }
+.bigplay { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 72px; height: 72px; border-radius: 50%; border: 0; background: rgba(0, 0, 0, .55); color: #fff; display: grid; place-items: center; cursor: pointer; padding-left: 4px; }
+.ctrl { position: absolute; inset: auto 0 0 0; display: flex; align-items: center; gap: 8px; padding: 10px 10px max(10px, env(safe-area-inset-bottom, 0px)); background: linear-gradient(transparent, rgba(0, 0, 0, .75)); color: #fff; }
+.ctrl button { flex: none; width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: #fff; display: grid; place-items: center; cursor: pointer; }
+.ctrl button:hover { background: rgba(255, 255, 255, .15); }
+.ctrl input[type='range'] { flex: 1; min-width: 0; accent-color: var(--gold); height: 4px; cursor: pointer; }
+.ctrl .time { flex: none; font-size: 12px; font-variant-numeric: tabular-nums; opacity: .9; }
 .side h1 { font-size: 22px; line-height: 1.25; margin: 0 0 8px; text-wrap: balance; }
 .side .date { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
 .side .caption { margin: 0 0 10px; }

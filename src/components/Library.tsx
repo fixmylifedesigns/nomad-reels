@@ -58,6 +58,12 @@ export default function Library({ videos, profile }: { videos: Video[]; profile:
         <div className="bio-block">
           <p className="name">{profile.name}</p>
           <p className="bio">{profile.bio[lang].join('\n')}</p>
+          {profile.website && (
+            <a className="weblink" href={profile.website} target="_blank" rel="noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1" /><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" /></svg>
+              {profile.website.replace(/^https?:\/\//, '')}
+            </a>
+          )}
         </div>
       </header>
 

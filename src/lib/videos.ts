@@ -25,6 +25,7 @@ export interface Profile {
   handle: string;
   name: string;
   instagram: string;
+  website?: string;
   avatar: string;
   bio: Record<Lang, string[]>;
 }

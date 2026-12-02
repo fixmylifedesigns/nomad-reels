@@ -2,9 +2,18 @@
   "handle": "fixmylifenyc",
   "name": "Irving · Dominican Nomad",
   "instagram": "https://www.instagram.com/fixmylifenyc/",
+  "website": "https://fixmylifeco.com",
   "avatar": "/brand/avatar-360.png",
   "bio": {
-    "en": ["🇩🇴🇺🇸 Digital nomad, 7+ years living abroad", "✈️ Travel & moving hacks from real experience", "🇪🇸 Next stop: Spain — follow the move"],
-    "es": ["🇩🇴🇺🇸 Nómada digital, 7+ años viviendo afuera", "✈️ Trucos de viaje y mudanza de experiencia real", "🇪🇸 Próxima parada: España — sigue la mudanza"]
+    "en": [
+      "🇩🇴🇺🇸 Digital nomad, 7+ years living abroad",
+      "✈️ Travel & moving hacks from real experience",
+      "🇪🇸 Next stop: Spain — follow the move"
+    ],
+    "es": [
+      "🇩🇴🇺🇸 Nómada digital, 7+ años viviendo afuera",
+      "✈️ Trucos de viaje y mudanza de experiencia real",
+      "🇪🇸 Próxima parada: España — sigue la mudanza"
+    ]
   }
 }
