@@ -1,0 +1,239 @@
+{
+ "dur": 65.07,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 3.91,
+   "chunks": [
+    {
+     "text": "You're at the airport,",
+     "a": 0.45,
+     "b": 1.507
+    },
+    {
+     "text": "filling out the Dominican Republic's new e-ticket.",
+     "a": 1.507,
+     "b": 3.91
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 4.23,
+   "b": 7.92,
+   "chunks": [
+    {
+     "text": "It asks for your flight number.",
+     "a": 4.23,
+     "b": 5.5
+    },
+    {
+     "text": "You hop over to WhatsApp for a second to find it.",
+     "a": 5.78,
+     "b": 7.92
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 8.24,
+   "b": 13.62,
+   "chunks": [
+    {
+     "text": "You come back...",
+     "a": 8.24,
+     "b": 9.303
+    },
+    {
+     "text": "and it says: \"Reconnecting\".",
+     "a": 9.303,
+     "b": 11.162
+    },
+    {
+     "text": "The form is empty.",
+     "a": 11.162,
+     "b": 12.358
+    },
+    {
+     "text": "Back to square one.",
+     "a": 12.358,
+     "b": 13.62
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 13.94,
+   "b": 18.37,
+   "chunks": [
+    {
+     "text": "Why does this happen?",
+     "a": 13.94,
+     "b": 14.89
+    },
+    {
+     "text": "Everything points to the site using something called a WebSocket.",
+     "a": 15.17,
+     "b": 18.37
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 18.69,
+   "b": 25.03,
+   "chunks": [
+    {
+     "text": "A WebSocket is like an open phone call between your phone and the server.",
+     "a": 18.69,
+     "b": 22.41
+    },
+    {
+     "text": "While the call is on, everything works live.",
+     "a": 22.69,
+     "b": 25.03
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 25.35,
+   "b": 30.05,
+   "chunks": [
+    {
+     "text": "But when you switch apps,",
+     "a": 25.35,
+     "b": 26.656
+    },
+    {
+     "text": "your phone pauses the browser to save battery.",
+     "a": 26.656,
+     "b": 29.058
+    },
+    {
+     "text": "And the call drops.",
+     "a": 29.058,
+     "b": 30.05
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 30.37,
+   "b": 37.17,
+   "chunks": [
+    {
+     "text": "When you come back, the page reconnects.",
+     "a": 30.37,
+     "b": 32.34
+    },
+    {
+     "text": "The problem is, what you typed lived in that call,",
+     "a": 32.62,
+     "b": 35.34
+    },
+    {
+     "text": "and nothing saved it on your phone.",
+     "a": 35.62,
+     "b": 37.17
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 37.49,
+   "b": 42.86,
+   "chunks": [
+    {
+     "text": "That's the bug:",
+     "a": 37.49,
+     "b": 38.15
+    },
+    {
+     "text": "the page doesn't save the form's state.",
+     "a": 38.43,
+     "b": 40.54
+    },
+    {
+     "text": "It reconnects, and starts blank.",
+     "a": 40.82,
+     "b": 42.86
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 43.18,
+   "b": 48.7,
+   "chunks": [
+    {
+     "text": "The technical fix is simple:",
+     "a": 43.18,
+     "b": 44.695
+    },
+    {
+     "text": "save your progress in the browser as you type,",
+     "a": 44.695,
+     "b": 47.185
+    },
+    {
+     "text": "and restore it on reconnect.",
+     "a": 47.185,
+     "b": 48.7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "a": 49.02,
+   "b": 55.39,
+   "chunks": [
+    {
+     "text": "Until then, have your passport, flight, and address ready before you start.",
+     "a": 49.02,
+     "b": 53.174
+    },
+    {
+     "text": "And don't switch apps until you're done.",
+     "a": 53.174,
+     "b": 55.39
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "a": 55.71,
+   "b": 58.05,
+   "chunks": [
+    {
+     "text": "Has this happened to you?",
+     "a": 55.71,
+     "b": 56.76
+    },
+    {
+     "text": "Tell me in the comments.",
+     "a": 57.04,
+     "b": 58.05
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "a": 58.37,
+   "b": 63.15,
+   "chunks": [
+    {
+     "text": "If you like videos like this, follow me.",
+     "a": 58.37,
+     "b": 60.821
+    },
+    {
+     "text": "Your favorite Dominican digital nomad.",
+     "a": 60.821,
+     "b": 63.15
+    }
+   ]
+  }
+ ]
+}

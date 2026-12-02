@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.netlify/
+__pycache__/
+studio/videos/**/scenes/
+studio/videos/**/stills/
+studio/videos/**/*.wav
+studio/videos/**/video.mp4
+studio/videos/**/list.txt
+.DS_Store

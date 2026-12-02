@@ -1,0 +1,183 @@
+{
+ "dur": 60.88,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 4.01,
+   "chunks": [
+    {
+     "text": "Moving to Spain with an American driver's license?",
+     "a": 0.45,
+     "b": 2.89
+    },
+    {
+     "text": "Here's the bad news.",
+     "a": 3.17,
+     "b": 4.01
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 4.33,
+   "b": 9.36,
+   "chunks": [
+    {
+     "text": "Spain has no exchange agreement with any U.S. state.",
+     "a": 4.33,
+     "b": 6.97
+    },
+    {
+     "text": "You can't just swap it for a Spanish license.",
+     "a": 7.25,
+     "b": 9.36
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 9.68,
+   "b": 17.59,
+   "chunks": [
+    {
+     "text": "So you start from zero:",
+     "a": 9.68,
+     "b": 10.83
+    },
+    {
+     "text": "driving school, a theory exam, and a road test.",
+     "a": 11.11,
+     "b": 14.17
+    },
+    {
+     "text": "Only about half of people pass each one on the first try.",
+     "a": 14.45,
+     "b": 17.59
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 17.91,
+   "b": 24.34,
+   "chunks": [
+    {
+     "text": "And the international permit won't save you.",
+     "a": 17.91,
+     "b": 19.71
+    },
+    {
+     "text": "Once you're a resident, your foreign license and that permit only work for six months.",
+     "a": 19.99,
+     "b": 24.34
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 24.66,
+   "b": 30.86,
+   "chunks": [
+    {
+     "text": "But here's the trick.",
+     "a": 24.66,
+     "b": 25.49
+    },
+    {
+     "text": "Spain does have an exchange agreement with the Dominican Republic.",
+     "a": 25.77,
+     "b": 28.67
+    },
+    {
+     "text": "For a car license, no exam needed.",
+     "a": 28.95,
+     "b": 30.86
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 31.18,
+   "b": 39.7,
+   "chunks": [
+    {
+     "text": "If you're a dual citizen, or you live in the D.R., that license is way easier to get.",
+     "a": 31.18,
+     "b": 36.428
+    },
+    {
+     "text": "Argentina, Colombia and Peru are on Spain's list too.",
+     "a": 36.428,
+     "b": 39.7
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 40.02,
+   "b": 46.52,
+   "chunks": [
+    {
+     "text": "In the D.R., you pass a quick theory test,",
+     "a": 40.02,
+     "b": 43.28
+    },
+    {
+     "text": "get your learner's permit,",
+     "a": 43.56,
+     "b": 45.11
+    },
+    {
+     "text": "and after at least fifteen days, you take the driving test.",
+     "a": 45.39,
+     "b": 46.52
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 46.84,
+   "b": 52.71,
+   "chunks": [
+    {
+     "text": "One catch:",
+     "a": 46.84,
+     "b": 47.51
+    },
+    {
+     "text": "get it before you become a resident in Spain.",
+     "a": 47.79,
+     "b": 49.9
+    },
+    {
+     "text": "A license issued after that can't be exchanged.",
+     "a": 50.18,
+     "b": 52.71
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 53.03,
+   "b": 58.96,
+   "chunks": [
+    {
+     "text": "I'll be attempting this for my move to Spain.",
+     "a": 53.03,
+     "b": 55.217
+    },
+    {
+     "text": "Want to see if it works out? Follow me.",
+     "a": 55.217,
+     "b": 57.113
+    },
+    {
+     "text": "Your favorite Dominican digital nomad.",
+     "a": 57.113,
+     "b": 58.96
+    }
+   ]
+  }
+ ]
+}

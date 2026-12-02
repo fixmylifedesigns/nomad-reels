@@ -1,0 +1,239 @@
+{
+ "dur": 69.26,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 4.42,
+   "chunks": [
+    {
+     "text": "Estás en el aeropuerto,",
+     "a": 0.45,
+     "b": 1.684
+    },
+    {
+     "text": "llenando el nuevo e-ticket de República Dominicana.",
+     "a": 1.684,
+     "b": 4.42
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 4.74,
+   "b": 8.31,
+   "chunks": [
+    {
+     "text": "Te pide el número de vuelo.",
+     "a": 4.74,
+     "b": 6.06
+    },
+    {
+     "text": "Sales un segundito a WhatsApp para buscarlo.",
+     "a": 6.34,
+     "b": 8.31
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 8.63,
+   "b": 14.71,
+   "chunks": [
+    {
+     "text": "Vuelves...",
+     "a": 8.63,
+     "b": 9.37
+    },
+    {
+     "text": "y dice: \"Reconectando\".",
+     "a": 9.65,
+     "b": 11.43
+    },
+    {
+     "text": "El formulario está vacío.",
+     "a": 11.71,
+     "b": 12.99
+    },
+    {
+     "text": "Otra vez desde cero.",
+     "a": 13.27,
+     "b": 14.71
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 15.03,
+   "b": 19.45,
+   "chunks": [
+    {
+     "text": "¿Por qué pasa esto?",
+     "a": 15.03,
+     "b": 16.165
+    },
+    {
+     "text": "Todo apunta a que la página usa algo llamado WebSocket.",
+     "a": 16.165,
+     "b": 19.45
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 19.77,
+   "b": 26.03,
+   "chunks": [
+    {
+     "text": "Un WebSocket es como una llamada abierta entre tu teléfono y el servidor.",
+     "a": 19.77,
+     "b": 23.42
+    },
+    {
+     "text": "Mientras la llamada sigue, todo funciona en vivo.",
+     "a": 23.7,
+     "b": 26.03
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 26.35,
+   "b": 32.38,
+   "chunks": [
+    {
+     "text": "Pero cuando cambias de app,",
+     "a": 26.35,
+     "b": 27.75
+    },
+    {
+     "text": "el teléfono pone el navegador en pausa para ahorrar batería.",
+     "a": 28.03,
+     "b": 31.17
+    },
+    {
+     "text": "Y la llamada se cae.",
+     "a": 31.45,
+     "b": 32.38
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 32.7,
+   "b": 40.1,
+   "chunks": [
+    {
+     "text": "Al volver, la página se reconecta.",
+     "a": 32.7,
+     "b": 34.713
+    },
+    {
+     "text": "El problema es que lo que escribiste vivía en esa llamada,",
+     "a": 34.713,
+     "b": 38.146
+    },
+    {
+     "text": "y nadie lo guardó en tu teléfono.",
+     "a": 38.146,
+     "b": 40.1
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 40.42,
+   "b": 45.62,
+   "chunks": [
+    {
+     "text": "Ese es el bug:",
+     "a": 40.42,
+     "b": 41.203
+    },
+    {
+     "text": "la página no guarda el estado del formulario.",
+     "a": 41.203,
+     "b": 43.719
+    },
+    {
+     "text": "Se reconecta, y empieza en blanco.",
+     "a": 43.719,
+     "b": 45.62
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 45.94,
+   "b": 52.3,
+   "chunks": [
+    {
+     "text": "La solución técnica es sencilla:",
+     "a": 45.94,
+     "b": 47.79
+    },
+    {
+     "text": "guardar el progreso en el navegador mientras escribes,",
+     "a": 48.07,
+     "b": 50.57
+    },
+    {
+     "text": "y recuperarlo al reconectar.",
+     "a": 50.85,
+     "b": 52.3
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "a": 52.62,
+   "b": 59.94,
+   "chunks": [
+    {
+     "text": "Mientras tanto, ten a mano tu pasaporte, tu vuelo y tu dirección antes de empezar.",
+     "a": 52.62,
+     "b": 57.75
+    },
+    {
+     "text": "Y no cambies de app hasta terminar.",
+     "a": 57.75,
+     "b": 59.94
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "a": 60.26,
+   "b": 62.88,
+   "chunks": [
+    {
+     "text": "¿A ti te ha pasado?",
+     "a": 60.26,
+     "b": 61.25
+    },
+    {
+     "text": "Cuéntalo en los comentarios.",
+     "a": 61.53,
+     "b": 62.88
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "a": 63.2,
+   "b": 67.34,
+   "chunks": [
+    {
+     "text": "Si te gustan videos como este, sígueme.",
+     "a": 63.2,
+     "b": 65.2
+    },
+    {
+     "text": "Tu nómada digital dominicano favorito.",
+     "a": 65.48,
+     "b": 67.34
+    }
+   ]
+  }
+ ]
+}

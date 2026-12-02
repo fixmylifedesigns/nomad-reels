@@ -1,0 +1,183 @@
+{
+ "dur": 67.3,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 5.1,
+   "chunks": [
+    {
+     "text": "¿Te mudas a España con una licencia de conducir americana?",
+     "a": 0.45,
+     "b": 3.42
+    },
+    {
+     "text": "Te tengo malas noticias.",
+     "a": 3.7,
+     "b": 5.1
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 5.42,
+   "b": 11.6,
+   "chunks": [
+    {
+     "text": "España no tiene acuerdo de canje con ningún estado de Estados Unidos.",
+     "a": 5.42,
+     "b": 9.14
+    },
+    {
+     "text": "No puedes cambiarla por una licencia española.",
+     "a": 9.42,
+     "b": 11.6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 11.92,
+   "b": 19.72,
+   "chunks": [
+    {
+     "text": "Así que empiezas desde cero:",
+     "a": 11.92,
+     "b": 13.64
+    },
+    {
+     "text": "autoescuela, examen teórico y examen práctico.",
+     "a": 13.64,
+     "b": 16.465
+    },
+    {
+     "text": "Solo cerca de la mitad aprueba cada uno a la primera.",
+     "a": 16.465,
+     "b": 19.72
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 20.04,
+   "b": 27.08,
+   "chunks": [
+    {
+     "text": "Y el permiso internacional no te salva.",
+     "a": 20.04,
+     "b": 21.96
+    },
+    {
+     "text": "Cuando ya eres residente, tu licencia extranjera y ese permiso solo sirven por seis meses.",
+     "a": 22.24,
+     "b": 27.08
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 27.4,
+   "b": 34.54,
+   "chunks": [
+    {
+     "text": "Pero aquí está el truco.",
+     "a": 27.4,
+     "b": 28.49
+    },
+    {
+     "text": "España sí tiene acuerdo de canje con República Dominicana.",
+     "a": 28.77,
+     "b": 31.75
+    },
+    {
+     "text": "Para la licencia de carro, no hace falta examen.",
+     "a": 32.03,
+     "b": 34.54
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 34.86,
+   "b": 43.36,
+   "chunks": [
+    {
+     "text": "Si tienes doble ciudadanía, o vives allá, esa licencia es mucho más fácil de sacar.",
+     "a": 34.86,
+     "b": 39.692
+    },
+    {
+     "text": "Argentina, Colombia y Perú también están en la lista de España.",
+     "a": 39.692,
+     "b": 43.36
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 43.68,
+   "b": 52.1,
+   "chunks": [
+    {
+     "text": "En Dominicana, pasas un examen teórico rápido,",
+     "a": 43.68,
+     "b": 46.77
+    },
+    {
+     "text": "sacas tu permiso de aprendizaje,",
+     "a": 47.05,
+     "b": 48.71
+    },
+    {
+     "text": "y después de al menos quince días, tomas el examen práctico.",
+     "a": 48.99,
+     "b": 52.1
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 52.42,
+   "b": 58.6,
+   "chunks": [
+    {
+     "text": "Ojo:",
+     "a": 52.42,
+     "b": 52.84
+    },
+    {
+     "text": "sácala antes de hacerte residente en España.",
+     "a": 53.12,
+     "b": 55.7
+    },
+    {
+     "text": "Una licencia emitida después no se puede canjear.",
+     "a": 55.98,
+     "b": 58.6
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 58.92,
+   "b": 65.38,
+   "chunks": [
+    {
+     "text": "Voy a intentar esto para mi mudanza a España.",
+     "a": 58.92,
+     "b": 61.405
+    },
+    {
+     "text": "¿Quieres ver si funciona? Sígueme.",
+     "a": 61.405,
+     "b": 63.282
+    },
+    {
+     "text": "Tu nómada digital dominicano favorito.",
+     "a": 63.282,
+     "b": 65.38
+    }
+   ]
+  }
+ ]
+}
