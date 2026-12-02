@@ -1,0 +1,190 @@
+{
+ "dur": 70.35,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 5.76,
+   "chunks": [
+    {
+     "text": "Did you know?",
+     "a": 0.45,
+     "b": 1.14
+    },
+    {
+     "text": "If you're from one of these countries, you can get a European passport in just 2 years.",
+     "a": 1.14,
+     "b": 5.76
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 6.08,
+   "b": 14.54,
+   "chunks": [
+    {
+     "text": "Normally, Spain asks for 10 years of legal residence before you can apply for citizenship.",
+     "a": 6.08,
+     "b": 10.78
+    },
+    {
+     "text": "But if you were born a citizen of a Latin American country, it's only 2.",
+     "a": 10.78,
+     "b": 14.54
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 14.86,
+   "b": 20.62,
+   "chunks": [
+    {
+     "text": "The same goes for Brazil, Portugal, the Philippines, Andorra, Equatorial Guinea and Sephardic Jews.",
+     "a": 14.86,
+     "b": 20.62
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 20.94,
+   "b": 30.06,
+   "chunks": [
+    {
+     "text": "Why does it matter?",
+     "a": 20.94,
+     "b": 22.08
+    },
+    {
+     "text": "A Spanish passport makes you a citizen of the European Union.",
+     "a": 22.08,
+     "b": 25.74
+    },
+    {
+     "text": "You can live, work and study in any of its 27 countries, no visa needed.",
+     "a": 25.74,
+     "b": 30.06
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 30.38,
+   "b": 35.59,
+   "chunks": [
+    {
+     "text": "It also gets you into 186 destinations without a visa.",
+     "a": 30.38,
+     "b": 33.83
+    },
+    {
+     "text": "That's more than a U.S. passport.",
+     "a": 34.11,
+     "b": 35.59
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 35.91,
+   "b": 40.53,
+   "chunks": [
+    {
+     "text": "And the best part:",
+     "a": 35.91,
+     "b": 36.55
+    },
+    {
+     "text": "you don't have to give up your original nationality.",
+     "a": 36.83,
+     "b": 38.7
+    },
+    {
+     "text": "You keep both passports.",
+     "a": 38.98,
+     "b": 40.53
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 40.85,
+   "b": 47.69,
+   "chunks": [
+    {
+     "text": "The rules:",
+     "a": 40.85,
+     "b": 41.4
+    },
+    {
+     "text": "2 years of legal, continuous residence in Spain, right before you apply.",
+     "a": 41.68,
+     "b": 45.69
+    },
+    {
+     "text": "Time as a tourist doesn't count.",
+     "a": 45.97,
+     "b": 47.69
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 48.01,
+   "b": 57.64,
+   "chunks": [
+    {
+     "text": "You also pass the CCSE, a test on Spain's constitution and culture.",
+     "a": 48.01,
+     "b": 52.094
+    },
+    {
+     "text": "Spanish speakers skip the language exam.",
+     "a": 52.094,
+     "b": 54.532
+    },
+    {
+     "text": "The decision can take 1 to 2 years after you apply.",
+     "a": 54.532,
+     "b": 57.64
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 57.96,
+   "b": 63.45,
+   "chunks": [
+    {
+     "text": "Americans, by comparison, need 10 years.",
+     "a": 57.96,
+     "b": 60.32
+    },
+    {
+     "text": "I'm Dominican, so I'm trying this with my move to Spain.",
+     "a": 60.6,
+     "b": 63.45
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "a": 63.77,
+   "b": 68.43,
+   "chunks": [
+    {
+     "text": "If you want to see if it works out, follow me.",
+     "a": 63.77,
+     "b": 66.322
+    },
+    {
+     "text": "Your favorite Dominican digital nomad.",
+     "a": 66.322,
+     "b": 68.43
+    }
+   ]
+  }
+ ]
+}

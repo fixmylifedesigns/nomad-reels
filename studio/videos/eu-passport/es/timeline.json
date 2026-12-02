@@ -1,0 +1,190 @@
+{
+ "dur": 74.65,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 6.18,
+   "chunks": [
+    {
+     "text": "¿Sabías esto?",
+     "a": 0.45,
+     "b": 1.269
+    },
+    {
+     "text": "Si eres de uno de estos países, puedes tener pasaporte europeo en solo 2 años.",
+     "a": 1.269,
+     "b": 6.18
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 6.5,
+   "b": 14.23,
+   "chunks": [
+    {
+     "text": "Normalmente, España pide 10 años de residencia legal para pedir la nacionalidad.",
+     "a": 6.5,
+     "b": 11.06
+    },
+    {
+     "text": "Pero si eres latinoamericano de nacimiento, son solo 2.",
+     "a": 11.34,
+     "b": 14.23
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 14.55,
+   "b": 21.13,
+   "chunks": [
+    {
+     "text": "Lo mismo aplica para Brasil, Portugal, Filipinas, Andorra, Guinea Ecuatorial y los sefardíes.",
+     "a": 14.55,
+     "b": 21.13
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 21.45,
+   "b": 31.16,
+   "chunks": [
+    {
+     "text": "¿Y para qué sirve?",
+     "a": 21.45,
+     "b": 22.29
+    },
+    {
+     "text": "Con el pasaporte español eres ciudadano de la Unión Europea.",
+     "a": 22.57,
+     "b": 26.0
+    },
+    {
+     "text": "Puedes vivir, trabajar y estudiar en cualquiera de sus 27 países, sin visa.",
+     "a": 26.28,
+     "b": 31.16
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 31.48,
+   "b": 37.69,
+   "chunks": [
+    {
+     "text": "Además, entras sin visa a 186 destinos.",
+     "a": 31.48,
+     "b": 35.27
+    },
+    {
+     "text": "Más que con el pasaporte de Estados Unidos.",
+     "a": 35.55,
+     "b": 37.69
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 38.01,
+   "b": 42.3,
+   "chunks": [
+    {
+     "text": "Y lo mejor:",
+     "a": 38.01,
+     "b": 38.61
+    },
+    {
+     "text": "no tienes que renunciar a tu nacionalidad.",
+     "a": 38.89,
+     "b": 40.71
+    },
+    {
+     "text": "Te quedas con los dos pasaportes.",
+     "a": 40.99,
+     "b": 42.3
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 42.62,
+   "b": 50.12,
+   "chunks": [
+    {
+     "text": "Las reglas:",
+     "a": 42.62,
+     "b": 43.344
+    },
+    {
+     "text": "2 años de residencia legal y continua en España, justo antes de aplicar.",
+     "a": 43.344,
+     "b": 48.081
+    },
+    {
+     "text": "El tiempo de turista no cuenta.",
+     "a": 48.081,
+     "b": 50.12
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 50.44,
+   "b": 61.1,
+   "chunks": [
+    {
+     "text": "También pasas el CCSE, un examen sobre la Constitución y la cultura de España.",
+     "a": 50.44,
+     "b": 55.331
+    },
+    {
+     "text": "Si hablas español, no necesitas el examen de idioma.",
+     "a": 55.331,
+     "b": 58.592
+    },
+    {
+     "text": "La respuesta puede tardar de 1 a 2 años.",
+     "a": 58.592,
+     "b": 61.1
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 61.42,
+   "b": 68.12,
+   "chunks": [
+    {
+     "text": "Un americano, en cambio, necesita 10 años.",
+     "a": 61.42,
+     "b": 63.955
+    },
+    {
+     "text": "Yo soy dominicano, así que lo voy a intentar con mi mudanza a España.",
+     "a": 63.955,
+     "b": 68.12
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "a": 68.44,
+   "b": 72.73,
+   "chunks": [
+    {
+     "text": "Si quieres ver si funciona, sígueme.",
+     "a": 68.44,
+     "b": 70.49
+    },
+    {
+     "text": "Tu nómada digital dominicano favorito.",
+     "a": 70.77,
+     "b": 72.73
+    }
+   ]
+  }
+ ]
+}

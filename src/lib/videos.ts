@@ -31,8 +31,11 @@ export interface Profile {
 
 export const REPO = 'https://github.com/fixmylifedesigns/nomad-reels';
 
-/** Newest first. */
-export const videos: Video[] = [...(videosData as Video[])].sort((a, b) => b.date.localeCompare(a.date));
+/** Newest first; on the same date, the one added later to videos.json comes first. */
+export const videos: Video[] = (videosData as Video[])
+  .map((v, i) => ({ v, i }))
+  .sort((a, b) => b.v.date.localeCompare(a.v.date) || b.i - a.i)
+  .map(({ v }) => v);
 export const profile = profileData as Profile;
 
 export const available = (v: Video): Lang[] => LANGS.filter((l) => v.langs[l]);

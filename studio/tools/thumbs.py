@@ -13,7 +13,17 @@ def big_text(img, s_, cy, col, font=F24, cx=W // 2):
 def save(img, name):
     img.convert('RGB').resize((1080, 1920), Image.NEAREST).save(OUTFILE)
 
-if which.startswith('lic'):
+if which.startswith('eu'):
+    exec(open(os.path.join(proj, '..', 'scenes.py'), encoding='utf-8').read(), globals())
+    es = which == 'eu_es'
+    img = outro_bg().copy(); addglow(img, 135, 140, 130, (255, 255, 255), .15)
+    lines = ('PASAPORTE', 'EUROPEO', 'EN 2 AÑOS') if es else ('EUROPEAN', 'PASSPORT', 'IN 2 YEARS')
+    big_text(img, lines[0], 72, (255, 255, 255)); big_text(img, lines[1], 100, (255, 255, 255)); big_text(img, lines[2], 132, (255, 214, 60))
+    for k, fk in enumerate(('dr', 'mx', 'co', 'ar', 'pe', 'br')): put(img, fl(fk, 30, 20), 135 - 3 * 38 + k * 38 + 4, 172)
+    put_c(img, eu_flag(64, 42), 64, 236); put_c(img, pass_es(), 208, 236, .8)
+    sp = closeup('wink'); put(img, sp, 135 - sp.width // 2, 262); sparkle(img, 135 + 34, 262 + 52, 1)
+    save(img, 'x')
+elif which.startswith('lic'):
     es = which == 'lic_es'
     img = outro_bg().copy(); addglow(img, 135, 150, 130, (255, 255, 255), .15)
     big_text(img, '¿LICENCIA' if es else 'US LICENSE', 80, (255, 255, 255)); big_text(img, 'EN ESPAÑA?' if es else 'IN SPAIN?', 110, (255, 214, 60))

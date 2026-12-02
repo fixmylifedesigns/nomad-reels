@@ -13,6 +13,7 @@ The repo has two parts:
 
 | Slug | Languages | Download |
 |---|---|---|
+| `eu-passport-2-years` | EN · ES | [EN mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/eu-passport-2-years/en.mp4) · [ES mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/eu-passport-2-years/es.mp4) |
 | `license-loophole` | EN · ES | [EN mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/license-loophole/en.mp4) · [ES mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/license-loophole/es.mp4) |
 | `eticket-reconnecting` | EN · ES | [EN mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/eticket-reconnecting/en.mp4) · [ES mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/eticket-reconnecting/es.mp4) |
 
@@ -26,7 +27,7 @@ content/profile.json        ← handle, name, bio (EN/ES)
 public/videos/<slug>/       ← <lang>.mp4 + <lang>.jpg
 src/                        ← Next.js site (App Router, static export)
 studio/engine/              ← shared pixel helpers + fonts
-studio/videos/<slug>/<lang> ← vert.py (scenes), voice.py (script), audio.py, vo/*.mp3, timeline.json
+studio/videos/<slug>/<lang> ← vert.py (scenes; eu-passport shares ../scenes.py), voice.py (script), audio.py, vo/*.mp3, timeline.json
 studio/tools/               ← render.sh, thumbs.py, publish.py
 studio/brand/               ← profile photos, Instagram bio + captions
 ```

@@ -2,12 +2,28 @@
   {
     "slug": "license-loophole",
     "date": "2026-12-03",
-    "tags": ["spain", "driver's license", "dominican republic", "moving abroad", "españa", "licencia de conducir", "república dominicana", "mudarse"],
+    "tags": [
+      "spain",
+      "driver's license",
+      "dominican republic",
+      "moving abroad",
+      "españa",
+      "licencia de conducir",
+      "república dominicana",
+      "mudarse"
+    ],
     "langs": {
       "en": {
         "title": "US license in Spain? The Dominican trick",
         "caption": "Moving to Spain with a US license? 🇺🇸➡️🇪🇸 You can't exchange it, and after 6 months as a resident it stops working. The trick: get a Dominican license 🇩🇴 before you become a resident. I'm trying this for my move. Follow to see if it works! 🚗",
-        "hashtags": ["#digitalnomad", "#movingtospain", "#spain", "#driverslicense", "#dominican", "#travelhacks"],
+        "hashtags": [
+          "#digitalnomad",
+          "#movingtospain",
+          "#spain",
+          "#driverslicense",
+          "#dominican",
+          "#travelhacks"
+        ],
         "video": "/videos/license-loophole/en.mp4",
         "cover": "/videos/license-loophole/en.jpg",
         "duration": 60.9
@@ -15,29 +31,66 @@
       "es": {
         "title": "¿Licencia americana en España? El truco dominicano",
         "caption": "¿Te mudas a España con licencia americana? 🇺🇸➡️🇪🇸 No se puede canjear, y después de 6 meses como residente ya no te sirve. El truco: sacar la licencia dominicana 🇩🇴 antes de hacerte residente. Voy a intentarlo en mi mudanza. ¡Sígueme para ver si funciona! 🚗",
-        "hashtags": ["#nómadadigital", "#dominicanosenelmundo", "#españa", "#licenciadeconducir", "#mudarseaespaña", "#tipsdeviaje"],
+        "hashtags": [
+          "#nómadadigital",
+          "#dominicanosenelmundo",
+          "#españa",
+          "#licenciadeconducir",
+          "#mudarseaespaña",
+          "#tipsdeviaje"
+        ],
         "video": "/videos/license-loophole/es.mp4",
         "cover": "/videos/license-loophole/es.jpg",
         "duration": 67.3
       }
     },
     "sources": [
-      { "title": "DGT — Países con convenio de canje", "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/index.html" },
-      { "title": "DGT — Conducir con un permiso extranjero", "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/conducir-con-un-permiso-extranjero/index.html" },
-      { "title": "Veritas Gestión — Canje República Dominicana", "url": "https://veritasgestion.com/trafico/canje-carnet-conducir/canje-republica-dominicana/" },
-      { "title": "Drivi — Carnet de aprendizaje RD", "url": "https://drivi.com.do/requisitos-para-adquirir-carnet-de-aprendizaje/" },
-      { "title": "Murcia Today — Spanish driving test pass rates", "url": "https://m.murciatoday.com/driving-test-divide-in-andalucía-reveals-sharp-provincial-gaps_1000267100-a.html" }
+      {
+        "title": "DGT — Países con convenio de canje",
+        "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/index.html"
+      },
+      {
+        "title": "DGT — Conducir con un permiso extranjero",
+        "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/conducir-con-un-permiso-extranjero/index.html"
+      },
+      {
+        "title": "Veritas Gestión — Canje República Dominicana",
+        "url": "https://veritasgestion.com/trafico/canje-carnet-conducir/canje-republica-dominicana/"
+      },
+      {
+        "title": "Drivi — Carnet de aprendizaje RD",
+        "url": "https://drivi.com.do/requisitos-para-adquirir-carnet-de-aprendizaje/"
+      },
+      {
+        "title": "Murcia Today — Spanish driving test pass rates",
+        "url": "https://m.murciatoday.com/driving-test-divide-in-andalucía-reveals-sharp-provincial-gaps_1000267100-a.html"
+      }
     ]
   },
   {
     "slug": "eticket-reconnecting",
     "date": "2026-12-01",
-    "tags": ["e-ticket", "dominican republic", "websocket", "bug", "travel", "república dominicana", "aeropuerto", "formulario"],
+    "tags": [
+      "e-ticket",
+      "dominican republic",
+      "websocket",
+      "bug",
+      "travel",
+      "república dominicana",
+      "aeropuerto",
+      "formulario"
+    ],
     "langs": {
       "en": {
         "title": "Why the DR e-ticket erases your form",
         "caption": "Filled out the Dominican e-ticket, switched apps, and it wiped everything? 😩 Here's why it happens (WebSockets + a form that never saves its state) and how to avoid it. Has this happened to you? 👇",
-        "hashtags": ["#dominicanrepublic", "#eticket", "#travelhacks", "#webdev", "#digitalnomad"],
+        "hashtags": [
+          "#dominicanrepublic",
+          "#eticket",
+          "#travelhacks",
+          "#webdev",
+          "#digitalnomad"
+        ],
         "video": "/videos/eticket-reconnecting/en.mp4",
         "cover": "/videos/eticket-reconnecting/en.jpg",
         "duration": 65.1
@@ -45,17 +98,106 @@
       "es": {
         "title": "¿Por qué el e-ticket borra tu formulario?",
         "caption": "¿Llenaste el e-ticket de RD, cambiaste de app y se borró todo? 😩 Te explico por qué pasa (WebSockets + un formulario que no guarda el estado) y cómo evitarlo. ¿A ti te ha pasado? 👇",
-        "hashtags": ["#repúblicadominicana", "#eticket", "#tipsdeviaje", "#nómadadigital", "#dominicanosenelmundo"],
+        "hashtags": [
+          "#repúblicadominicana",
+          "#eticket",
+          "#tipsdeviaje",
+          "#nómadadigital",
+          "#dominicanosenelmundo"
+        ],
         "video": "/videos/eticket-reconnecting/es.mp4",
         "cover": "/videos/eticket-reconnecting/es.jpg",
         "duration": 69.3
       }
     },
     "sources": [
-      { "title": "Dominican Today — new eTicket system surpasses 67,000 users", "url": "https://dominicantoday.com/dominican-republics-new-eticket-system-surpasses-67000-users/" },
-      { "title": "El Nuevo Diario — La puerta digital del país", "url": "https://elnuevodiario.com.do/la-puerta-digital-del-pais/" },
-      { "title": "Microsoft Learn — Blazor SignalR guidance", "url": "https://learn.microsoft.com/en-nz/aspnet/core/blazor/fundamentals/signalr?view=aspnetcore-9.0" },
-      { "title": "Elixir Forum — mobile tab switching triggers reconnect", "url": "https://elixirforum.com/t/mobile-tab-switching-triggers-full-page-reload-in-liveview-is-this-expected-behavior/71188" }
+      {
+        "title": "Dominican Today — new eTicket system surpasses 67,000 users",
+        "url": "https://dominicantoday.com/dominican-republics-new-eticket-system-surpasses-67000-users/"
+      },
+      {
+        "title": "El Nuevo Diario — La puerta digital del país",
+        "url": "https://elnuevodiario.com.do/la-puerta-digital-del-pais/"
+      },
+      {
+        "title": "Microsoft Learn — Blazor SignalR guidance",
+        "url": "https://learn.microsoft.com/en-nz/aspnet/core/blazor/fundamentals/signalr?view=aspnetcore-9.0"
+      },
+      {
+        "title": "Elixir Forum — mobile tab switching triggers reconnect",
+        "url": "https://elixirforum.com/t/mobile-tab-switching-triggers-full-page-reload-in-liveview-is-this-expected-behavior/71188"
+      }
+    ]
+  },
+  {
+    "slug": "eu-passport-2-years",
+    "date": "2026-12-03",
+    "tags": [
+      "citizenship",
+      "doble nacionalidad",
+      "dominican republic",
+      "españa",
+      "eu",
+      "european passport",
+      "latin america",
+      "latinoamérica",
+      "nacionalidad",
+      "pasaporte europeo",
+      "spain"
+    ],
+    "langs": {
+      "en": {
+        "title": "European passport in 2 years? If you're Latino, yes",
+        "caption": "Did you know? 🇪🇺 If you were born a citizen of a Latin American country (or Brazil, Portugal, the Philippines, Andorra or Equatorial Guinea), Spain lets you apply for citizenship after just 2 years of legal residence instead of 10. That's an EU passport: live, work and study in 27 countries, and you keep your original nationality. I'm Dominican, so I'm trying it. Follow along! 🇩🇴➡️🇪🇸",
+        "hashtags": [
+          "#digitalnomad",
+          "#spain",
+          "#europeanpassport",
+          "#dualcitizenship",
+          "#latino",
+          "#movingtospain"
+        ],
+        "video": "/videos/eu-passport-2-years/en.mp4",
+        "cover": "/videos/eu-passport-2-years/en.jpg",
+        "duration": 70.3
+      },
+      "es": {
+        "title": "¿Pasaporte europeo en 2 años? Si eres latino, sí",
+        "caption": "¿Sabías esto? 🇪🇺 Si eres latinoamericano de nacimiento (o de Brasil, Portugal, Filipinas, Andorra o Guinea Ecuatorial), España te deja pedir la nacionalidad con solo 2 años de residencia legal en vez de 10. Eso es un pasaporte europeo: vivir, trabajar y estudiar en 27 países, y te quedas con tu nacionalidad. Yo soy dominicano y lo voy a intentar. ¡Sígueme para ver cómo me va! 🇩🇴➡️🇪🇸",
+        "hashtags": [
+          "#nómadadigital",
+          "#dominicanosenelmundo",
+          "#españa",
+          "#pasaporteeuropeo",
+          "#doblenacionalidad",
+          "#mudarseaespaña"
+        ],
+        "video": "/videos/eu-passport-2-years/es.mp4",
+        "cover": "/videos/eu-passport-2-years/es.jpg",
+        "duration": 74.7
+      }
+    },
+    "sources": [
+      {
+        "title": "Spain nationality law (Ley 19/2015, RD 1004/2015) — BOE",
+        "url": "https://www.boe.es/buscar/pdf/2015/BOE-A-2015-12047-consolidado.pdf"
+      },
+      {
+        "title": "Latin Times — the real rules behind the two-year shortcut",
+        "url": "https://www.latintimes.com/spanish-dual-nationality-latin-americans-real-rules-behind-two-year-shortcut-599438"
+      },
+      {
+        "title": "Costa Luz Lawyers — Spanish citizenship for Latin Americans 2026",
+        "url": "https://www.costaluzlawyers.com/spanish-citizenship-for-latin-americans-2026-2-year-pathway/"
+      },
+      {
+        "title": "Euronews — Henley Passport Index, July 2026",
+        "url": "https://www.euronews.com/travel/2026/07/24/europe-once-again-dominates-passport-power-ranking-with-30-countries-in-the-top-10"
+      },
+      {
+        "title": "European Commission — Free movement and residence",
+        "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/eu-citizenship/movement-and-residence_en"
+      }
     ]
   }
 ]
