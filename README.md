@@ -2,6 +2,8 @@
 
 32-bit pixel-art educational Reels in English and Spanish for **[@fixmylifenyc](https://www.instagram.com/fixmylifenyc/)**, your favorite Dominican digital nomad.
 
+**Live library:** https://fixmylifenyc-reels.netlify.app
+
 The repo has two parts:
 
 - **`studio/`** is the render pipeline: script, ElevenLabs voice, pixel scenes, chiptune mix, cover art and brand assets. Read **[studio/PIPELINE.md](studio/PIPELINE.md)** for the full process and its rules.
@@ -46,4 +48,4 @@ npm run dev      # http://localhost:3000
 npm run build    # static site in out/
 ```
 
-Netlify builds it with `netlify.toml` (`npm run build`, publish `out`).
+Netlify project `fixmylifenyc-reels` builds it with `netlify.toml` (`npm run build`, publish `out`).
