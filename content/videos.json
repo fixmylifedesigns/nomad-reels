@@ -199,5 +199,81 @@
         "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/eu-citizenship/movement-and-residence_en"
       }
     ]
+  },
+  {
+    "slug": "kfc-christmas-japan",
+    "date": "2026-12-03",
+    "tags": [
+      "7-eleven",
+      "christmas",
+      "familymart",
+      "fried chicken",
+      "japan",
+      "japón",
+      "kfc",
+      "konbini",
+      "navidad",
+      "pollo frito",
+      "tiendas de conveniencia",
+      "tokyo"
+    ],
+    "langs": {
+      "en": {
+        "title": "Why Japan eats KFC for Christmas",
+        "caption": "Did you know? 🎄🍗 In Japan, Christmas dinner is a bucket of fried chicken. It started with a 1974 ad campaign, \"Kentucky for Christmas!\", and now people reserve weeks ahead. Konbini like 7-Eleven and FamilyMart sell Christmas chicken sets too. We did it the Japanese way: Santa hats and fried chicken on a Christmas Eve date. 🎅",
+        "hashtags": [
+          "#japan",
+          "#christmasinjapan",
+          "#kfc",
+          "#konbini",
+          "#japanlife",
+          "#digitalnomad"
+        ],
+        "video": "/videos/kfc-christmas-japan/en.mp4",
+        "cover": "/videos/kfc-christmas-japan/en.jpg",
+        "duration": 72.0
+      },
+      "es": {
+        "title": "¿Por qué en Japón comen KFC en Navidad?",
+        "caption": "¿Sabías esto? 🎄🍗 En Japón, la cena de Navidad es un cubo de pollo frito. Empezó con una campaña de 1974, \"¡Kentucky para Navidad!\", y hoy la gente reserva con semanas de anticipación. Las tiendas de conveniencia como 7-Eleven y FamilyMart también venden combos de pollo navideño. Lo hicimos al estilo japonés: gorros de Santa y pollo frito en una cita de Nochebuena. 🎅",
+        "hashtags": [
+          "#japón",
+          "#navidadenjapón",
+          "#kfc",
+          "#konbini",
+          "#vidaenjapón",
+          "#nómadadigital"
+        ],
+        "video": "/videos/kfc-christmas-japan/es.mp4",
+        "cover": "/videos/kfc-christmas-japan/es.jpg",
+        "duration": 78.0
+      }
+    },
+    "sources": [
+      {
+        "title": "KFC Global — How 'Kentucky for Christmas' began in Japan",
+        "url": "https://global.kfc.com/stories/how-kentucky-for-christmas-began-in-japan/"
+      },
+      {
+        "title": "GaijinPot — The true story of why people in Japan eat KFC at Christmas",
+        "url": "https://blog.gaijinpot.com/the-true-story-of-why-people-in-japan-eat-kfc-at-christmas/"
+      },
+      {
+        "title": "Smithsonian — Why Japan is obsessed with KFC on Christmas",
+        "url": "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960"
+      },
+      {
+        "title": "Time Out Tokyo — How does Japan celebrate Christmas?",
+        "url": "https://www.timeout.com/tokyo/things-to-do/tokyo-q-a-how-does-japan-celebrate-christmas"
+      },
+      {
+        "title": "FamilyMart — Christmas chicken sets 2026",
+        "url": "https://www.family.co.jp/campaign/spot/famima-xmas2026_ifpb5w3/chicken.html"
+      },
+      {
+        "title": "Impress Gourmet Watch — 7-Eleven Christmas chicken 2026",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2140721.html"
+      }
+    ]
   }
 ]

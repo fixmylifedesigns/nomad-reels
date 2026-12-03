@@ -13,7 +13,19 @@ def big_text(img, s_, cy, col, font=F24, cx=W // 2):
 def save(img, name):
     img.convert('RGB').resize((1080, 1920), Image.NEAREST).save(OUTFILE)
 
-if which.startswith('eu'):
+if which.startswith('xm'):
+    exec(open(os.path.join(proj, '..', 'scenes.py'), encoding='utf-8').read(), globals())
+    es = which == 'xm_es'
+    img = street('night').copy(); lights(img, 0.3, y0=62); snow(img, 1.7)
+    l1, l2 = ('¿KFC EN', 'NAVIDAD?') if es else ('KFC FOR', 'CHRISTMAS?')
+    big_text(img, l1, 82, (255, 255, 255)); big_text(img, l2, 112, (255, 214, 60))
+    jp(img, 'クリスマスには チキン', 135, 146, (255, 236, 150), FJ12)
+    put_c(img, bucket(), 135, 214, 1.3)
+    for k, x_ in (('yui_x', 70), ('irving_x', 200)):
+        sp = guy(k, 'handup' if k == 'yui_x' else 'stand', 'happy'); sp = sp.resize((int(sp.width * 1.3), int(sp.height * 1.3)), Image.NEAREST)
+        put(img, sp, x_ - sp.width // 2, 420 - sp.height + 50)
+    save(img, 'x')
+elif which.startswith('eu'):
     exec(open(os.path.join(proj, '..', 'scenes.py'), encoding='utf-8').read(), globals())
     es = which == 'eu_es'
     img = outro_bg().copy(); addglow(img, 135, 140, 130, (255, 255, 255), .15)

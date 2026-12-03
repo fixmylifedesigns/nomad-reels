@@ -1,0 +1,178 @@
+{
+ "dur": 72.02,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 4.46,
+   "chunks": [
+    {
+     "text": "Did you know?",
+     "a": 0.45,
+     "b": 1.07
+    },
+    {
+     "text": "In Japan, Christmas dinner is a bucket of KFC.",
+     "a": 1.35,
+     "b": 4.46
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 4.78,
+   "b": 9.46,
+   "chunks": [
+    {
+     "text": "Christmas isn't a religious holiday here.",
+     "a": 4.78,
+     "b": 6.71
+    },
+    {
+     "text": "Only about 1% of people in Japan are Christian.",
+     "a": 6.99,
+     "b": 9.46
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 9.78,
+   "b": 17.75,
+   "chunks": [
+    {
+     "text": "Christmas Eve is a date night, even more romantic than Valentine's Day.",
+     "a": 9.78,
+     "b": 14.1
+    },
+    {
+     "text": "So we did it the Japanese way: Santa hats and fried chicken.",
+     "a": 14.1,
+     "b": 17.75
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 18.07,
+   "b": 28.12,
+   "chunks": [
+    {
+     "text": "How did this start?",
+     "a": 18.07,
+     "b": 19.424
+    },
+    {
+     "text": "KFC opened in Japan in 1970.",
+     "a": 19.424,
+     "b": 21.42
+    },
+    {
+     "text": "In 1974, it launched a Christmas campaign: Kurisumasu ni wa Kentakkii! Kentucky for Christmas!",
+     "a": 21.42,
+     "b": 28.12
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 28.44,
+   "b": 38.78,
+   "chunks": [
+    {
+     "text": "The story goes that foreigners couldn't find turkey,",
+     "a": 28.44,
+     "b": 31.24
+    },
+    {
+     "text": "so they bought fried chicken instead.",
+     "a": 31.24,
+     "b": 33.233
+    },
+    {
+     "text": "The manager credited with the idea later admitted he told people it was a Western tradition. It wasn't.",
+     "a": 33.233,
+     "b": 38.78
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 39.1,
+   "b": 50.04,
+   "chunks": [
+    {
+     "text": "But it worked.",
+     "a": 39.1,
+     "b": 39.77
+    },
+    {
+     "text": "Today, people reserve weeks ahead, and lines can last up to 2 hours.",
+     "a": 40.05,
+     "b": 44.46
+    },
+    {
+     "text": "December 24th is KFC Japan's busiest day, about 10 times a normal day.",
+     "a": 44.74,
+     "b": 50.04
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 50.36,
+   "b": 61.24,
+   "chunks": [
+    {
+     "text": "Convenience stores joined in too.",
+     "a": 50.36,
+     "b": 52.13
+    },
+    {
+     "text": "7-Eleven and FamilyMart sell Christmas chicken sets you can reserve ahead.",
+     "a": 52.41,
+     "b": 56.53
+    },
+    {
+     "text": "FamilyMart's party set has 9 pieces of chicken for about 3,100 yen.",
+     "a": 56.81,
+     "b": 61.24
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 61.56,
+   "b": 65.17,
+   "chunks": [
+    {
+     "text": "Add a strawberry Christmas cake,",
+     "a": 61.56,
+     "b": 63.1
+    },
+    {
+     "text": "and that's Christmas in Japan.",
+     "a": 63.38,
+     "b": 65.17
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 65.49,
+   "b": 70.1,
+   "chunks": [
+    {
+     "text": "If you like videos like this, follow me.",
+     "a": 65.49,
+     "b": 67.854
+    },
+    {
+     "text": "Your favorite Dominican digital nomad.",
+     "a": 67.854,
+     "b": 70.1
+    }
+   ]
+  }
+ ]
+}

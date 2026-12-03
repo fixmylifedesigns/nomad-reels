@@ -1,0 +1,178 @@
+{
+ "dur": 78.0,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 4.89,
+   "chunks": [
+    {
+     "text": "¿Sabías esto?",
+     "a": 0.45,
+     "b": 1.19
+    },
+    {
+     "text": "En Japón, la cena de Navidad es un cubo de KFC.",
+     "a": 1.47,
+     "b": 4.89
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 5.21,
+   "b": 10.95,
+   "chunks": [
+    {
+     "text": "Aquí la Navidad no es una fiesta religiosa.",
+     "a": 5.21,
+     "b": 7.87
+    },
+    {
+     "text": "Solo cerca del 1% de los japoneses es cristiano.",
+     "a": 8.15,
+     "b": 10.95
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 11.27,
+   "b": 19.77,
+   "chunks": [
+    {
+     "text": "La Nochebuena es noche de citas, más romántica que San Valentín.",
+     "a": 11.27,
+     "b": 15.391
+    },
+    {
+     "text": "Así que lo hicimos al estilo japonés: gorros de Santa y pollo frito.",
+     "a": 15.391,
+     "b": 19.77
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 20.09,
+   "b": 30.38,
+   "chunks": [
+    {
+     "text": "¿Cómo empezó esto?",
+     "a": 20.09,
+     "b": 21.472
+    },
+    {
+     "text": "KFC abrió en Japón en 1970.",
+     "a": 21.472,
+     "b": 23.546
+    },
+    {
+     "text": "En 1974 lanzó su campaña de Navidad: ¡Kurisumasu ni wa Kentakkii! ¡Kentucky para Navidad!",
+     "a": 23.546,
+     "b": 30.38
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 30.7,
+   "b": 41.51,
+   "chunks": [
+    {
+     "text": "La historia dice que unos extranjeros no encontraban pavo,",
+     "a": 30.7,
+     "b": 33.804
+    },
+    {
+     "text": "y compraron pollo frito.",
+     "a": 33.804,
+     "b": 35.088
+    },
+    {
+     "text": "El gerente al que le dan el crédito admitió después que le decía a la gente que era una tradición occidental. No lo era.",
+     "a": 35.088,
+     "b": 41.51
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 41.83,
+   "b": 53.06,
+   "chunks": [
+    {
+     "text": "Pero funcionó.",
+     "a": 41.83,
+     "b": 42.68
+    },
+    {
+     "text": "Hoy la gente reserva con semanas de anticipación, y las filas pueden durar hasta 2 horas.",
+     "a": 42.68,
+     "b": 48.082
+    },
+    {
+     "text": "El 24 de diciembre es el día más fuerte de KFC Japón, unas 10 veces un día normal.",
+     "a": 48.082,
+     "b": 53.06
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 53.38,
+   "b": 66.43,
+   "chunks": [
+    {
+     "text": "Las tiendas de conveniencia también se unieron.",
+     "a": 53.38,
+     "b": 56.1
+    },
+    {
+     "text": "7-Eleven y FamilyMart venden combos de pollo navideño que puedes reservar.",
+     "a": 56.38,
+     "b": 61.2
+    },
+    {
+     "text": "El combo fiesta de FamilyMart trae 9 piezas de pollo por unos 3,100 yenes.",
+     "a": 61.48,
+     "b": 66.43
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 66.75,
+   "b": 71.06,
+   "chunks": [
+    {
+     "text": "Súmale un pastel navideño de fresas,",
+     "a": 66.75,
+     "b": 69.03
+    },
+    {
+     "text": "y esa es la Navidad en Japón.",
+     "a": 69.31,
+     "b": 71.06
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 71.38,
+   "b": 76.08,
+   "chunks": [
+    {
+     "text": "Si te gustan videos como este, sígueme.",
+     "a": 71.38,
+     "b": 73.67
+    },
+    {
+     "text": "Tu nómada digital dominicano favorito.",
+     "a": 73.95,
+     "b": 76.08
+    }
+   ]
+  }
+ ]
+}
