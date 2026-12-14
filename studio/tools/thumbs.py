@@ -1,6 +1,6 @@
 import sys, os
 """9:16 Reel cover. usage: thumbs.py <project_dir> <variant> <out.png>
-variants: lic_es, lic_en (license-loophole), et_es, et_en (eticket-reconnecting).
+variants: lic_es, lic_en (license-loophole), et_es, et_en (eticket-reconnecting), eu_*, xm_*, ap_en, ap_es (apec-card).
 Keeps title + face inside the centre 3:4 band (native y 60-420) that the Instagram profile grid shows."""
 proj, which, OUTFILE = os.path.abspath(sys.argv[1]), sys.argv[2], os.path.abspath(sys.argv[3])
 os.chdir(proj); sys.argv = ['x', 'none']
@@ -24,6 +24,19 @@ if which.startswith('xm'):
     for k, x_ in (('yui_x', 70), ('irving_x', 200)):
         sp = guy(k, 'handup' if k == 'yui_x' else 'stand', 'happy'); sp = sp.resize((int(sp.width * 1.3), int(sp.height * 1.3)), Image.NEAREST)
         put(img, sp, x_ - sp.width // 2, 420 - sp.height + 50)
+    save(img, 'x')
+elif which.startswith('ap'):
+    exec(open(os.path.join(proj, '..', 'scenes.py'), encoding='utf-8').read(), globals())
+    es = which == 'ap_es'
+    img = outro_bg().copy(); addglow(img, 135, 150, 130, (255, 255, 255), .15)
+    lines = ('SALTA LA', 'FILA EN', 'JAPÓN') if es else ('SKIP THE', 'LINE IN', 'JAPAN')
+    l3 = lines[2].replace('Ó', 'O')  # the pixel font has no capital Ó: draw the accent by hand
+    big_text(img, lines[0], 62, (255, 255, 255)); big_text(img, lines[1], 90, (255, 255, 255)); big_text(img, l3, 118, (255, 214, 60))
+    if es:
+        x0 = W // 2 - tw(l3, F24) // 2; ox = x0 + (F24.getlength('JAP') + F24.getlength('JAPO')) / 2; top = 118 + F24.getbbox('O')[1]
+        ImageDraw.Draw(img).polygon([(ox - 4, top - 1), (ox + 1, top - 7), (ox + 6, top - 7), (ox + 1, top - 1)], fill=(255, 214, 60), outline=INK)
+    put_c(img, abtc(), 135, 204)
+    sp = closeup('wink'); put(img, sp, 135 - sp.width // 2, 262); sparkle(img, 135 + 34, 262 + 52, 1)
     save(img, 'x')
 elif which.startswith('eu'):
     exec(open(os.path.join(proj, '..', 'scenes.py'), encoding='utf-8').read(), globals())

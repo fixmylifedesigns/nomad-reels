@@ -1,0 +1,163 @@
+{
+ "dur": 67.43,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 4.98,
+   "chunks": [
+    {
+     "text": "¿Sabías esto?",
+     "a": 0.45,
+     "b": 1.22
+    },
+    {
+     "text": "Hay una tarjeta que te deja saltarte la fila normal de inmigración en Japón.",
+     "a": 1.5,
+     "b": 4.98
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 5.3,
+   "b": 13.96,
+   "chunks": [
+    {
+     "text": "Se llama APEC Business Travel Card.",
+     "a": 5.3,
+     "b": 7.37
+    },
+    {
+     "text": "Te da acceso a los carriles rápidos APEC en aeropuertos de Asia-Pacífico,",
+     "a": 7.65,
+     "b": 11.3
+    },
+    {
+     "text": "incluyendo Narita, Haneda y Kansai.",
+     "a": 11.58,
+     "b": 13.96
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 14.28,
+   "b": 22.23,
+   "chunks": [
+    {
+     "text": "Y no tienes que ser un gran ejecutivo.",
+     "a": 14.28,
+     "b": 16.551
+    },
+    {
+     "text": "Solo tienes que ser una persona de negocios real, que comercia bienes, servicios o inversiones.",
+     "a": 16.551,
+     "b": 22.23
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 22.55,
+   "b": 30.32,
+   "chunks": [
+    {
+     "text": "Así que si viajas a Japón a comprar cartas Pokémon, juegos retro o consolas para revender,",
+     "a": 22.55,
+     "b": 27.373
+    },
+    {
+     "text": "eso es comercio de bienes. Eso es un viaje de negocios.",
+     "a": 27.373,
+     "b": 30.32
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 30.64,
+   "b": 37.32,
+   "chunks": [
+    {
+     "text": "¿Pero comprar para tu propia colección?",
+     "a": 30.64,
+     "b": 32.811
+    },
+    {
+     "text": "Eso es turismo, no negocio. La tarjeta es solo para viajes puramente de negocios.",
+     "a": 32.811,
+     "b": 37.32
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 37.64,
+   "b": 45.51,
+   "chunks": [
+    {
+     "text": "Si eres estadounidense, primero necesitas Global Entry.",
+     "a": 37.64,
+     "b": 40.625
+    },
+    {
+     "text": "Luego la tarjeta cuesta 70 dólares más, y dura cinco años, o hasta que venza tu pasaporte.",
+     "a": 40.625,
+     "b": 45.51
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 45.83,
+   "b": 52.11,
+   "chunks": [
+    {
+     "text": "Un detalle: la tarjeta de Estados Unidos solo te da el carril rápido.",
+     "a": 45.83,
+     "b": 49.471
+    },
+    {
+     "text": "No es una visa, y no te permite trabajar en Japón.",
+     "a": 49.471,
+     "b": 52.11
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 52.43,
+   "b": 60.69,
+   "chunks": [
+    {
+     "text": "Tip para revendedores:",
+     "a": 52.43,
+     "b": 53.776
+    },
+    {
+     "text": "lo que compras para revender no califica para el reembolso tax-free de Japón, así que calcula el 10% de impuesto.",
+     "a": 53.776,
+     "b": 60.69
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 61.01,
+   "b": 65.51,
+   "chunks": [
+    {
+     "text": "Si te gustan videos como este, sígueme.",
+     "a": 61.01,
+     "b": 63.24
+    },
+    {
+     "text": "Tu nómada digital dominicano favorito.",
+     "a": 63.52,
+     "b": 65.51
+    }
+   ]
+  }
+ ]
+}

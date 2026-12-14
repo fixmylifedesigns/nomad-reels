@@ -1,0 +1,24 @@
+{
+ "en": {
+  "1": ["Did you know?", "There's a card that lets you skip the regular immigration line in Japan."],
+  "2": ["It's called the APEC Business Travel Card.", "It gets you into the APEC fast-track lanes at airports across the Asia-Pacific,", "including Narita, Haneda and Kansai."],
+  "3": ["And you don't have to be a big corporate executive.", "You just have to be a real business person trading goods, services or investments."],
+  "4": ["So if you fly to Japan to buy Pokémon cards, retro games or consoles to resell,", "that's trade of goods. That's business travel."],
+  "5": ["But buying for your own collection?", "That's tourism, not business. The card is only for trips that are purely for business."],
+  "6": ["Americans need Global Entry first.", "Then the card is a 70-dollar add-on, good for five years, or until your passport expires."],
+  "7": ["One catch: the US card only gets you the fast lane.", "It's not a visa, and it doesn't let you work in Japan."],
+  "8": ["Pro tip for resellers:", "anything you buy to resell doesn't qualify for Japan's tax-free refund, so budget the 10% tax."],
+  "9": ["If you like videos like this, follow me.", "Your favorite Dominican digital nomad."]
+ },
+ "es": {
+  "1": ["¿Sabías esto?", "Hay una tarjeta que te deja saltarte la fila normal de inmigración en Japón."],
+  "2": ["Se llama APEC Business Travel Card.", "Te da acceso a los carriles rápidos APEC en aeropuertos de Asia-Pacífico,", "incluyendo Narita, Haneda y Kansai."],
+  "3": ["Y no tienes que ser un gran ejecutivo.", "Solo tienes que ser una persona de negocios real, que comercia bienes, servicios o inversiones."],
+  "4": ["Así que si viajas a Japón a comprar cartas Pokémon, juegos retro o consolas para revender,", "eso es comercio de bienes. Eso es un viaje de negocios."],
+  "5": ["¿Pero comprar para tu propia colección?", "Eso es turismo, no negocio. La tarjeta es solo para viajes puramente de negocios."],
+  "6": ["Si eres estadounidense, primero necesitas Global Entry.", "Luego la tarjeta cuesta 70 dólares más, y dura cinco años, o hasta que venza tu pasaporte."],
+  "7": ["Un detalle: la tarjeta de Estados Unidos solo te da el carril rápido.", "No es una visa, y no te permite trabajar en Japón."],
+  "8": ["Tip para revendedores:", "lo que compras para revender no califica para el reembolso tax-free de Japón, así que calcula el 10% de impuesto."],
+  "9": ["Si te gustan videos como este, sígueme.", "Tu nómada digital dominicano favorito."]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "dur": 65.2,
+ "lines": [
+  {
+   "line": 1,
+   "a": 0.45,
+   "b": 4.3,
+   "chunks": [
+    {
+     "text": "Did you know?",
+     "a": 0.45,
+     "b": 0.92
+    },
+    {
+     "text": "There's a card that lets you skip the regular immigration line in Japan.",
+     "a": 1.2,
+     "b": 4.3
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "a": 4.62,
+   "b": 13.89,
+   "chunks": [
+    {
+     "text": "It's called the APEC Business Travel Card.",
+     "a": 4.62,
+     "b": 6.87
+    },
+    {
+     "text": "It gets you into the APEC fast-track lanes at airports across the Asia-Pacific,",
+     "a": 7.15,
+     "b": 11.13
+    },
+    {
+     "text": "including Narita, Haneda and Kansai.",
+     "a": 11.41,
+     "b": 13.89
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "a": 14.21,
+   "b": 20.98,
+   "chunks": [
+    {
+     "text": "And you don't have to be a big corporate executive.",
+     "a": 14.21,
+     "b": 16.35
+    },
+    {
+     "text": "You just have to be a real business person trading goods, services or investments.",
+     "a": 16.63,
+     "b": 20.98
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "a": 21.3,
+   "b": 29.36,
+   "chunks": [
+    {
+     "text": "So if you fly to Japan to buy Pokémon cards, retro games or consoles to resell,",
+     "a": 21.3,
+     "b": 26.394
+    },
+    {
+     "text": "that's trade of goods. That's business travel.",
+     "a": 26.394,
+     "b": 29.36
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "a": 29.68,
+   "b": 36.17,
+   "chunks": [
+    {
+     "text": "But buying for your own collection?",
+     "a": 29.68,
+     "b": 31.557
+    },
+    {
+     "text": "That's tourism, not business. The card is only for trips that are purely for business.",
+     "a": 31.557,
+     "b": 36.17
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "a": 36.49,
+   "b": 44.24,
+   "chunks": [
+    {
+     "text": "Americans need Global Entry first.",
+     "a": 36.49,
+     "b": 38.87
+    },
+    {
+     "text": "Then the card is a 70-dollar add-on, good for five years, or until your passport expires.",
+     "a": 39.15,
+     "b": 44.24
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "a": 44.56,
+   "b": 50.67,
+   "chunks": [
+    {
+     "text": "One catch: the US card only gets you the fast lane.",
+     "a": 44.56,
+     "b": 47.528
+    },
+    {
+     "text": "It's not a visa, and it doesn't let you work in Japan.",
+     "a": 47.528,
+     "b": 50.67
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "a": 50.99,
+   "b": 58.78,
+   "chunks": [
+    {
+     "text": "Pro tip for resellers:",
+     "a": 50.99,
+     "b": 52.467
+    },
+    {
+     "text": "anything you buy to resell doesn't qualify for Japan's tax-free refund, so budget the 10% tax.",
+     "a": 52.467,
+     "b": 58.78
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "a": 59.1,
+   "b": 63.28,
+   "chunks": [
+    {
+     "text": "If you like videos like this, follow me.",
+     "a": 59.1,
+     "b": 61.1
+    },
+    {
+     "text": "Your favorite Dominican digital nomad.",
+     "a": 61.38,
+     "b": 63.28
+    }
+   ]
+  }
+ ]
+}

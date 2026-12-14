@@ -13,6 +13,7 @@ The repo has two parts:
 
 | Slug | Languages | Download |
 |---|---|---|
+| `apec-card-japan` | EN · ES | [EN mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/apec-card-japan/en.mp4) · [ES mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/apec-card-japan/es.mp4) |
 | `kfc-christmas-japan` | EN · ES | [EN mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/kfc-christmas-japan/en.mp4) · [ES mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/kfc-christmas-japan/es.mp4) |
 | `eu-passport-2-years` | EN · ES | [EN mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/eu-passport-2-years/en.mp4) · [ES mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/eu-passport-2-years/es.mp4) |
 | `license-loophole` | EN · ES | [EN mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/license-loophole/en.mp4) · [ES mp4](https://github.com/fixmylifedesigns/nomad-reels/raw/main/public/videos/license-loophole/es.mp4) |

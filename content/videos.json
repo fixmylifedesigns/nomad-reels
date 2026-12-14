@@ -275,5 +275,83 @@
         "url": "https://gourmet.watch.impress.co.jp/docs/news/2140721.html"
       }
     ]
+  },
+  {
+    "slug": "apec-card-japan",
+    "date": "2026-12-14",
+    "tags": [
+      "abtc",
+      "aeropuerto",
+      "airport",
+      "apec",
+      "business travel",
+      "global entry",
+      "immigration",
+      "inmigración",
+      "japan",
+      "japón",
+      "pokemon",
+      "resale",
+      "reventa",
+      "viaje de negocios"
+    ],
+    "langs": {
+      "en": {
+        "title": "Skip the immigration line in Japan (APEC card)",
+        "caption": "Did you know there's a card that lets you skip the regular immigration line in Japan? 🇯🇵✈️ The APEC Business Travel Card gets eligible business travelers into the APEC fast-track lanes, including Narita, Haneda and Kansai. Sourcing Pokémon cards, retro games or consoles for resale is trade of goods, so that trip can count as business travel. Buying for your own collection doesn't. Americans need Global Entry first, then it's a $70 add-on, good for 5 years. The US card is not a visa or work permit. Resellers: stock bought for resale doesn't get Japan's tax-free refund.",
+        "hashtags": [
+          "#japan",
+          "#apec",
+          "#traveltips",
+          "#businesstravel",
+          "#japantravel",
+          "#pokemoncards",
+          "#retrogaming",
+          "#digitalnomad"
+        ],
+        "video": "/videos/apec-card-japan/en.mp4",
+        "cover": "/videos/apec-card-japan/en.jpg",
+        "duration": 65.2
+      },
+      "es": {
+        "title": "Sáltate la fila de inmigración en Japón (tarjeta APEC)",
+        "caption": "¿Sabías que hay una tarjeta que te deja saltarte la fila normal de inmigración en Japón? 🇯🇵✈️ La APEC Business Travel Card te da acceso a los carriles rápidos APEC, incluyendo Narita, Haneda y Kansai. Comprar cartas Pokémon, juegos retro o consolas para revender es comercio de bienes, así que ese viaje puede contar como viaje de negocios. Comprar para tu colección no. Si eres estadounidense necesitas Global Entry primero, y luego cuesta 70 dólares más, por 5 años. La tarjeta de EE. UU. no es visa ni permiso de trabajo. Revendedores: lo que compras para revender no recibe el reembolso tax-free de Japón.",
+        "hashtags": [
+          "#japón",
+          "#apec",
+          "#tipsdeviaje",
+          "#viajedenegocios",
+          "#viajarajapón",
+          "#cartaspokemon",
+          "#juegosretro",
+          "#nómadadigital"
+        ],
+        "video": "/videos/apec-card-japan/es.mp4",
+        "cover": "/videos/apec-card-japan/es.jpg",
+        "duration": 67.4
+      }
+    },
+    "sources": [
+      {
+        "title": "CBP rule — U.S. APEC Business Travel Card (8 CFR 235.13)",
+        "url": "https://www.law.cornell.edu/cfr/text/8/235.13"
+      },
+      {
+        "title": "eCFR — 8 CFR 103.7 fees (ABTC $70)",
+        "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-103/subpart-A/section-103.7"
+      },
+      {
+        "title": "APEC — ABTC FAQ",
+        "url": "https://apec.org/groups/committee-on-trade-and-investment/business-mobility-group/faq"
+      },
+      {
+        "title": "MOFA Japan — ABTC fast-track airports",
+        "url": "https://www.mofa.go.jp/ecm/apec/pagewe_000001_00064.html"
+      },
+      {
+        "title": "Japan Tourism Agency — tax-free refund method (no resale items)",
+        "url": "https://www.mlit.go.jp/kankocho/tax-free/content/001990234.pdf"
+      }
+    ]
   }
 ]
